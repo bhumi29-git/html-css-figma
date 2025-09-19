@@ -1,0 +1,226 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: rgb(242, 227, 140);
+    color: black;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid black;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #c4690d;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color:  #c4690d;
+}
+
+/*main section*/
+.main{
+    background-image: url(gallery/hero.png);
+    background-size: cover;
+    background-position: center;
+    background-color: white;
+    padding: 180px;
+    text-align: center;
+    border-bottom: 4px solid black;
+}
+.main h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.main p{
+    font-size: 15px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+.btn{
+    display: inline-block;
+    background-color: brown;
+    color: white;
+    padding: 12px 30px;/*top bottom left right*/
+    border: 2px solid black;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: white;
+}
+
+/*about us*/
+.about{
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 40px;
+    justify-content: center;
+    align-items: center;
+}
+.about h2{
+    color: black;
+    margin-bottom: 25px;
+    border-bottom: 2px solid black;
+}
+.a-content p {
+  margin-bottom: 10px;
+  font-size: 18px; 
+}
+
+/*Collection*/
+.collections{
+    padding: 60px 40px;
+    text-align: center;
+}
+.collections h2{
+    color: black;
+    border-bottom: 2px solid black;
+}
+.grid{
+    padding: 40px;
+    display: flex;
+    gap:50px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.item{
+    background-color: whitesmoke;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 30px;
+    width: 250px;
+    transition: transform 0.5s;
+}
+
+.item:hover {
+    transform: translateY(-8px);
+}
+
+.item img {
+    max-width: 100%;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+/*footer*/
+.footer {
+  background-color: black;
+  color: #c4690d;
+  padding: 60px 20px 30px;
+  font-family: 'Lato', sans-serif;
+  border: 2px solid black;
+}
+
+.f-contant {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.f-column {
+  flex: 1 1 200px;
+}
+
+.f-column h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.f-column p,
+.f-column a {
+  font-size: 14px;
+  line-height: 1.6;
+  color: white;
+  text-decoration: none;
+}
+
+
+
+/* Newsletter */
+.form {
+  display: flex;
+  margin-top: 20px;
+}
+
+.form input {
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 4px;
+  flex: 1;
+}
+
+.form button {
+  padding: 8px 12px;
+  background-color: #d4af37;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 10px;
+  color: white;
+  font-size: 20px;
+ 
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .f-container {
+    flex-direction: column;
+    gap: 40px; 
+  }
+
+  .form {
+    flex-direction: column;
+  }
+
+  .form input,
+  .form button {
+    width: 100%;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
